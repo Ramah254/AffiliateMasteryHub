@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Affiliate Marketing Tips, Reviews & Tutorials | Affiliate Mastery Hub</title>
+    <meta name="description" content="Expert affiliate marketing blog with in-depth reviews, tutorials, and strategies. Learn about Shopify, Elementor, ClickFunnels, and more from Affiliate Mastery Hub.">
+    <meta name="keywords" content="affiliate marketing blog, shopify review, elementor tutorial, clickfunnels guide, passive income tips">
+    <meta name="author" content="Affiliate Mastery Hub">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Affiliate Marketing Blog - Affiliate Mastery Hub">
+    <meta property="og:description" content="Expert affiliate marketing tips, reviews, and tutorials to help you build a profitable online business.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ramadhanomar.com/blog.html">
+    <meta property="og:image" content="resources/hero-bg.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Affiliate Marketing Blog - Affiliate Mastery Hub">
+    <meta name="twitter:description" content="Expert affiliate marketing tips, reviews, and tutorials to help you build a profitable online business.">
+    <meta name="twitter:image" content="resources/hero-bg.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'display': ['Playfair Display', 'serif'],
+                        'body': ['Inter', 'sans-serif'],
+                        'mono': ['JetBrains Mono', 'monospace']
+                    },
+                    colors: {
+                        'primary': '#1a2332',
+                        'secondary': '#ff6b35',
+                        'accent': '#4a90e2',
+                        'neutral': '#f8f9fa'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Animation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    
+    <!-- Custom Styles -->
+    <style>
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+        
+        .scroll-reveal.animate-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .nav-menu.active {
+            display: block;
+        }
+        
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        
+        .line-clamp-3 {
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        
+        .blog-search:focus {
+            box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+        }
+        
+        .category-filter {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+            background-position: right 0.5rem center;
+            background-repeat: no-repeat;
+            background-size: 1.5em 1.5em;
+            padding-right: 2.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: white;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            }
+        }
+    </style>
+</head>
+<body class="font-body bg-neutral text-gray-900">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-display font-bold text-primary">
+                        Affiliate<span class="text-secondary">Mastery</span>Hub
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="nav-link text-gray-700 hover:text-secondary px-3 py-2 text-sm font-medium transition-colors">Home</a>
+                        <a href="about.html" class="nav-link text-gray-700 hover:text-secondary px-3 py-2 text-sm font-medium transition-colors">About</a>
+                        <a href="blog.html" class="nav-link text-gray-900 hover:text-secondary px-3 py-2 text-sm font-medium transition-colors">Blog</a>
+                        <a href="contact.html" class="nav-link text-gray-700 hover:text-secondary px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                    </div>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="nav-toggle text-gray-700 hover:text-secondary p-2">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div class="nav-menu md:hidden">
+                <div class="px-2 pt-2 pb-3 space-y-1 bg-white border-t">
+                    <a href="index.html" class="block px-3 py-2 text-gray-700 hover:text-secondary transition-colors">Home</a>
+                    <a href="about.html" class="block px-3 py-2 text-gray-700 hover:text-secondary transition-colors">About</a>
+                    <a href="blog.html" class="block px-3 py-2 text-gray-900 hover:text-secondary transition-colors">Blog</a>
+                    <a href="contact.html" class="block px-3 py-2 text-gray-700 hover:text-secondary transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-primary text-white pt-24 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="scroll-reveal">
+                <h1 class="text-5xl font-display font-bold mb-6 leading-tight">
+                    Affiliate Marketing <span class="text-secondary">Blog</span>
+                </h1>
+                <p class="text-xl text-gray-300 leading-relaxed max-w-3xl mx-auto mb-8">
+                    Expert insights, honest reviews, and proven strategies to help you build a profitable affiliate marketing business. Learn from my 5+ years of experience and real-world testing.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#latest-posts" class="bg-secondary hover:bg-orange-600 text-white px-6 py-3 rounded-lg font-semibold transition-colors">
+                        Latest Articles
+                    </a>
+                    <a href="#categories" class="border-2 border-white text-white hover:bg-white hover:text-primary px-6 py-3 rounded-lg font-semibold transition-all duration-300">
+                        Browse by Category
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search and Filter Section -->
+    <section class="py-12 bg-white border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row gap-6 items-center justify-between">
+                <!-- Search Bar -->
+                <div class="flex-1 max-w-md">
+                    <div class="relative">
+                        <input type="text" placeholder="Search articles..." 
+                               class="blog-search w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent">
+                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                            <svg class="h-5 w-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Category Filter -->
+                <div class="flex flex-wrap gap-3">
+                    <select class="category-filter px-4 py-3 border border-gray-300 rounded-lg bg-white focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent">
+                        <option value="">All Categories</option>
+                        <option value="eCommerce">eCommerce</option>
+                        <option value="Web Design">Web Design</option>
+                        <option value="Education">Education</option>
+                        <option value="Marketing">Marketing</option>
+                        <option value="SEO">SEO</option>
+                        <option value="Email Marketing">Email Marketing</option>
+                        <option value="Design">Design</option>
+                        <option value="Tools">Tools</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Blog Section -->
+    <section id="latest-posts" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+                <!-- Blog Posts -->
+                <div class="lg:col-span-3">
+                    <div class="blog-posts-grid grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Blog posts will be loaded by JavaScript -->
+                    </div>
+                    
+                    <!-- Pagination -->
+                    <div class="pagination flex justify-center items-center space-x-2 mt-12">
+                        <!-- Pagination will be loaded by JavaScript -->
+                    </div>
+                </div>
+                
+                <!-- Sidebar -->
+                <div class="lg:col-span-1">
+                    <!-- About Author -->
+                    <div class="bg-white rounded-lg shadow-md p-6 mb-8 scroll-reveal">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">About Affiliate Mastery Hub</h3>
+                        <div class="flex items-center space-x-4 mb-4">
+                            <img src="resources/ramadhan-avatar.jpg" alt="Affiliate Mastery Hub" class="w-16 h-16 rounded-full object-cover">
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Affiliate Mastery Hub</h4>
+                                <p class="text-sm text-gray-600">Your Affiliate Marketing Resource</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            With 5+ years of experience in affiliate marketing, we help entrepreneurs and freelancers build profitable online businesses through proven strategies and honest recommendations.
+                        </p>
+                        <div class="mt-4">
+                            <a href="about.html" class="text-secondary hover:text-orange-600 font-semibold text-sm transition-colors">
+                                Learn More About Us →
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Popular Posts -->
+                    <div class="bg-white rounded-lg shadow-md p-6 mb-8 scroll-reveal">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">Popular Posts</h3>
+                        <div class="popular-posts space-y-4">
+                            <!-- Popular posts will be loaded by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <!-- Categories -->
+                    <div class="bg-white rounded-lg shadow-md p-6 mb-8 scroll-reveal">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">Categories</h3>
+                        <div class="space-y-2">
+                            <a href="#" class="tag-filter block px-3 py-2 text-gray-700 hover:bg-gray-100 hover:text-secondary rounded transition-colors" data-tag="">
+                                All Posts <span class="text-sm text-gray-500">(8)</span>
+                            </a>
+                            <a href="#" class="tag-filter block px-3 py-2 text-gray-700 hover:bg-gray-100 hover:text-secondary rounded transition-colors" data-tag="ecommerce">
+                                eCommerce <span class="text-sm text-gray-500">(2)</span>
+                            </a>
+                            <a href="#" class="tag-filter block px-3 py-2 text-gray-700 hover:bg-gray-100 hover:text-secondary rounded transition-colors" data-tag="marketing">
+                                Marketing <span class="text-sm text-gray-500">(2)</span>
+                            </a>
+                            <a href="#" class="tag-filter block px-3 py-2 text-gray-700 hover:bg-gray-100 hover:text-secondary rounded transition-colors" data-tag="seo">
+                                SEO <span class="text-sm text-gray-500">(1)</span>
+                            </a>
+                            <a href="#" class="tag-filter block px-3 py-2 text-gray-700 hover:bg-gray-100 hover:text-secondary rounded transition-colors" data-tag="design">
+                                Design <span class="text-sm text-gray-500">(1)</span>
+                            </a>
+                            <a href="#" class="tag-filter block px-3 py-2 text-gray-700 hover:bg-gray-100 hover:text-secondary rounded transition-colors" data-tag="education">
+                                Education <span class="text-sm text-gray-500">(1)</span>
+                            </a>
+                            <a href="#" class="tag-filter block px-3 py-2 text-gray-700 hover:bg-gray-100 hover:text-secondary rounded transition-colors" data-tag="tools">
+                                Tools <span class="text-sm text-gray-500">(1)</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Newsletter Signup -->
+                    <div class="bg-primary text-white rounded-lg shadow-md p-6 scroll-reveal">
+                        <h3 class="text-xl font-bold mb-4">Stay Updated</h3>
+                        <p class="text-gray-300 text-sm mb-4">
+                            Get the latest affiliate marketing tips and exclusive content delivered to your inbox.
+                        </p>
+                        <form class="newsletter-form space-y-3">
+                            <input type="email" name="email" placeholder="Your email address" required 
+                                   class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-secondary">
+                            <button type="submit" class="w-full bg-secondary hover:bg-orange-600 text-white px-4 py-3 rounded-lg font-semibold transition-colors">
+                                Subscribe
+                            </button>
+                        </form>
+                        <p class="text-xs text-gray-400 mt-3">
+                            No spam, unsubscribe anytime.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-reveal">
+                <h2 class="text-4xl font-display font-bold text-primary mb-4">Browse by Category</h2>
+                <p class="text-xl text-gray-600">
+                    Find articles tailored to your specific interests and goals
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <a href="#" class="tag-filter group bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-6 border border-blue-200 hover:border-blue-300 transition-all duration-300 scroll-reveal" data-tag="ecommerce">
+                    <div class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-xl mb-4 group-hover:scale-110 transition-transform">
+                        🛒
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">eCommerce</h3>
+                    <p class="text-gray-600 text-sm mb-3">
+                        Shopify, WooCommerce, and online store strategies
+                    </p>
+                    <span class="text-blue-600 font-semibold text-sm">2 Articles →</span>
+                </a>
+                
+                <a href="#" class="tag-filter group bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-6 border border-purple-200 hover:border-purple-300 transition-all duration-300 scroll-reveal" data-tag="marketing">
+                    <div class="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center text-white font-bold text-xl mb-4 group-hover:scale-110 transition-transform">
+                        📈
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Marketing</h3>
+                    <p class="text-gray-600 text-sm mb-3">
+                        Sales funnels, conversion optimization, and growth
+                    </p>
+                    <span class="text-purple-600 font-semibold text-sm">2 Articles →</span>
+                </a>
+                
+                <a href="#" class="tag-filter group bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-6 border border-green-200 hover:border-green-300 transition-all duration-300 scroll-reveal" data-tag="education">
+                    <div class="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center text-white font-bold text-xl mb-4 group-hover:scale-110 transition-transform">
+                        🎓
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Education</h3>
+                    <p class="text-gray-600 text-sm mb-3">
+                        Online courses, tutorials, and learning platforms
+                    </p>
+                    <span class="text-green-600 font-semibold text-sm">1 Article →</span>
+                </a>
+                
+                <a href="#" class="tag-filter group bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl p-6 border border-orange-200 hover:border-orange-300 transition-all duration-300 scroll-reveal" data-tag="tools">
+                    <div class="w-12 h-12 bg-orange-600 rounded-lg flex items-center justify-center text-white font-bold text-xl mb-4 group-hover:scale-110 transition-transform">
+                        🛠️
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Tools</h3>
+                    <p class="text-gray-600 text-sm mb-3">
+                        Software reviews, comparisons, and recommendations
+                    </p>
+                    <span class="text-orange-600 font-semibold text-sm">1 Article →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-2">
+                    <h3 class="text-2xl font-display font-bold mb-4">
+                        Affiliate<span class="text-secondary">Mastery</span>Hub
+                    </h3>
+                    <p class="text-gray-400 mb-4">
+                        Your premier destination for expert affiliate marketing guidance, proven strategies, and honest tool reviews to build profitable online businesses.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors">About</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="privacy-policy.html" class="text-gray-400 hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="terms-conditions.html" class="text-gray-400 hover:text-white transition-colors">Terms & Conditions</a></li>
+                        <li><a href="affiliate-disclosure.html" class="text-gray-400 hover:text-white transition-colors">Affiliate Disclosure</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p>Email: <a href="mailto:ramzaomar100@gmail.com" class="hover:text-white transition-colors">ramzaomar100@gmail.com</a></p>
+                        <p>Phone: <a href="tel:+254795822310" class="hover:text-white transition-colors">+254 795 822 310</a></p>
+                        <p>Location: Nairobi, Kenya</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2024 Affiliate Mastery Hub. All rights reserved. Built with passion for affiliate marketing excellence.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+    <script>
+        // Initialize blog functionality when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            // Smooth scroll to latest posts
+            document.querySelector('a[href="#latest-posts"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector('#latest-posts').scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            });
+            
+            // Smooth scroll to categories
+            document.querySelector('a[href="#categories"]').addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector('#categories').scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

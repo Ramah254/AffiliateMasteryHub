@@ -1,0 +1,32 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://ramadhanomar.com/sitemap.xml
+
+# Block access to admin and sensitive areas
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+
+# Allow crawling of important pages
+Allow: /index.html
+Allow: /about.html
+Allow: /blog.html
+Allow: /contact.html
+
+# Crawl delay to prevent server overload
+Crawl-delay: 1
+
+# User agent specific rules
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
